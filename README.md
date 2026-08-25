@@ -1,16 +1,34 @@
-## Hi there 👋
+# Senior Java Backend Engineer
 
-<!--
-**abhishek334665-akmlpy/abhishek334665-akmlpy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Java Backend Engineer with 17+ years of experience building Java-based backend applications and enterprise systems.
 
-Here are some ideas to get you started:
+## Technical Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java 21
+- Spring Boot
+- REST APIs
+- Data Structures & Algorithms
+- React
+- AI / Machine Learning
+
+## Selected Projects
+
+### Java 21 Features
+Modern Java 21 language and platform features with practical examples.
+
+### Java Backend Examples
+Focused Spring Boot backend projects covering practical backend development concepts.
+
+### DSA in Java
+Data Structures and Algorithms practice with interview-focused implementations.
+
+### React Examples
+Focused React projects and examples covering modern React concepts.
+
+### AIML Examples
+Hands-on machine learning examples, experiments, model evaluation, and practical implementations.
+
+## Current Learning Focus
+
+Continuously building practical examples while expanding across modern Java,
+backend development, React, and AI/ML.
